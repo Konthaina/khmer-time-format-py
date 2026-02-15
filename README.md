@@ -41,9 +41,9 @@ mypy src
 python -m build
 twine check dist/*
 twine upload dist/*
-git tag vX.Y.Z
+git tag v0.1.0
 git push origin main
-git push origin vX.Y.Z
+git push origin v0.1.0
 ```
 
 For GitHub Actions trusted publishing, see `.github/workflows/publish.yml`.
