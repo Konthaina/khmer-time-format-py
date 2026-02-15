@@ -39,11 +39,17 @@ mypy src
 
 ```bash
 python -m build
-twine check dist/*
-twine upload dist/*
+python -m twine check dist/*
+```
+
+Push a version tag to publish to PyPI via GitHub Actions:
+
+```bash
+# tag value becomes package version
 git tag v0.1.0
-git push origin main
 git push origin v0.1.0
 ```
 
-For GitHub Actions trusted publishing, see `.github/workflows/publish.yml`.
+Tag pushes matching `v*` trigger `.github/workflows/publish.yml`.
+
+With this setup, you do not need to edit the version in `pyproject.toml` for each release.

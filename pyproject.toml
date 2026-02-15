@@ -1,15 +1,15 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=68", "setuptools-scm[toml]>=8", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "khmer-time-format"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Format 12/24 hour time into Khmer (digits or words)."
 readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
-authors = [{name = "Your Name"}]
+authors = [{name = "Kon Thaina"}]
 keywords = ["khmer", "time", "format"]
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -18,8 +18,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/khmer-time-format-py"
-Repository = "https://github.com/your-username/khmer-time-format-py"
+Homepage = "https://github.com/Konthaina/khmer-time-format-py"
+Repository = "https://github.com/Konthaina/khmer-time-format-py"
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "ruff>=0.5", "mypy>=1.10"]
@@ -35,3 +35,7 @@ target-version = "py38"
 python_version = "3.8"
 strict = true
 mypy_path = ["src"]
+
+[tool.setuptools_scm]
+fallback_version = "0.0.0"
+local_scheme = "no-local-version"
